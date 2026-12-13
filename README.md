@@ -4,6 +4,8 @@ A static web app: annual land CO₂ uptake, 1959–2024, by region — explained
 by the six terrestrial carbon processes and observed through the 20 GCOS
 terrestrial Essential Climate Variables, under the GTOS framework.
 
+**Live site:** [neilbeckwith.github.io/Terrestrial-ledger](https://neilbeckwith.github.io/Terrestrial-ledger/)
+
 ## What it shows
 
 - **The active ledger (live counter)** — tonnes of CO₂ taken up since the
